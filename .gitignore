@@ -1,0 +1,17 @@
+# your data and your sessions stay on your machine
+data/
+state/
+logs/
+Presets/
+config/local.json
+config/profiles.json
+# experts you add yourself or clone from tick-replay-experts; only the examples are part of this repository
+Experts/*
+!Experts/Examples/
+# private notes and tools that depend on non-public projects
+NOTIZEN.md
+tools/build_dom_cache.py
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

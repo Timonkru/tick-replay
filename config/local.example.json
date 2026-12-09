@@ -1,0 +1,8 @@
+{
+  "ticks": "data/ticks",
+  "dom": "data/dom",
+  "calendar": "data/calendar/calendar.csv",
+  "calendar_rules": "",
+  "tester_reports": "data/tester_reports",
+  "experts": ["Experts"]
+}

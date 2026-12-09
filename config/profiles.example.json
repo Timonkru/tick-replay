@@ -1,0 +1,12 @@
+{
+  "usd_per": {"JPY": 0.0066},
+  "symbols": {
+    "EURUSD": {"quote": "USD", "contract": 100000, "digits": 5, "tz": "Europe/London",
+               "dukascopy": "INSTRUMENT_FX_MAJORS_EUR_USD"},
+    "JPN225": {"quote": "JPY", "contract": 100, "digits": 0, "tz": "Asia/Tokyo",
+               "dukascopy": "INSTRUMENT_IDX_ASIA_E_N225JAP"}
+  },
+  "brokers": {
+    "pepperstone": {"min_spread": {"EURUSD": 0.00002, "JPN225": 7}, "slip_stop": {"EURUSD": 0.00001, "JPN225": 3}}
+  }
+}
